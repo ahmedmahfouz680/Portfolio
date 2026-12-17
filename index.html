@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#0B1120] text-slate-300 font-sans antialiased selection:bg-blue-500 selection:text-white overflow-x-hidden">
+
+    <header class="sticky top-0 z-50 bg-[#0B1120]/90 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <a href="#" class="font-bold text-lg sm:text-xl text-white tracking-tight">
+                    Ahmed Mahfouz<span class="text-blue-500">.</span>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8 lg:gap-10 text-sm font-medium text-slate-300">
+                    <a href="#about" class="hover:text-blue-400 transition-colors">About</a>
+                    <a href="#skills" class="hover:text-blue-400 transition-colors">Skills</a>
+                    <a href="#projects" class="hover:text-blue-400 transition-colors">Projects</a>
+                    <a href="#contacts" class="hover:text-blue-400 transition-colors">Contacts</a>
+                </nav>
+
+                <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-slate-400 hover:bg-slate-800/70 hover:text-white focus:outline-none" aria-label="Menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0F172A] border-b border-slate-800 px-4 pt-2 pb-4 space-y-1">
+            <a href="#about" class="block px-3 py-3 rounded-lg text-slate-300 hover:bg-slate-800/80 hover:text-blue-400 font-medium text-sm">About</a>
+            <a href="#skills" class="block px-3 py-3 rounded-lg text-slate-300 hover:bg-slate-800/80 hover:text-blue-400 font-medium text-sm">Skills</a>
+            <a href="#projects" class="block px-3 py-3 rounded-lg text-slate-300 hover:bg-slate-800/80 hover:text-blue-400 font-medium text-sm">Projects</a>
+            <a href="#contacts" class="block px-3 py-3 rounded-lg text-slate-300 hover:bg-slate-800/80 hover:text-blue-400 font-medium text-sm">Contacts</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-16 sm:py-24 lg:py-28 bg-gradient-to-b from-[#0F172A] to-[#0B1120] border-b border-slate-800/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 sm:space-y-5">
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-tight">
+                    Ahmed Mahfouz
+                </h1>
+                <p class="text-lg sm:text-xl lg:text-2xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300 tracking-wide">
+                    Network Engineer
+                </p>
+                <p class="text-sm sm:text-base lg:text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed pt-1">
+                    Network Engineer with hands-on experience in enterprise networking, routing and switching, firewall administration, virtualization, and Windows Server management.
+                </p>
+                <div class="pt-3 sm:pt-4">
+                    <a href="#contacts" class="inline-block w-full sm:w-auto px-7 py-3.5 rounded-lg bg-blue-600 text-white font-semibold text-sm hover:bg-blue-500 transition-colors shadow-lg shadow-blue-600/20">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-16 sm:py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="mb-10 sm:mb-14 text-center">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-white">Technical Skills</h2>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-5 sm:gap-6 lg:gap-8">
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-blue-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3 flex items-center gap-3">
+                        <i class="fa-solid fa-network-wired text-blue-400 text-base sm:text-lg shrink-0"></i>
+                        <span>Routing & Switching</span>
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        TCIP/IP, OSPF, EIGRP, BGP, STP, VLANs, HSRP.
+                    </p>
+                </div>
+
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-sky-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3 flex items-center gap-3">
+                        <i class="fa-solid fa-shield-halved text-sky-400 text-base sm:text-lg shrink-0"></i>
+                        <span>Network Security</span>
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        FortiGate Firewalls (Security Policies, NAT, High Availability).
+                    </p>
+                </div>
+
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-sky-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3 flex items-center gap-3">
+                        <i class="fa-solid fa-shield-halved text-sky-400 text-base sm:text-lg shrink-0"></i>
+                        <span>System Administration</span>
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        Windows Server (Active Directory, DNS, DHCP, GPO).
+                    </p>
+                </div>
+
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-sky-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3 flex items-center gap-3">
+                        <i class="fa-solid fa-shield-halved text-sky-400 text-base sm:text-lg shrink-0"></i>
+                        <span>Virtualization & Storage</span>
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        VMware vSphere (ESXi, vCenter Server), Dell EMC Isilon.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-16 sm:py-24 lg:py-32 bg-[#0F172A]/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="mb-10 sm:mb-14 text-center">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-white">Featured Projects</h2>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-5 sm:gap-6 lg:gap-8">
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-blue-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3">Paragons - Enterprise FortiGate 200F Deployment & SD-WAN Integration</h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        Deployed and configured a FortiGate 200F firewall from scratch for Paragons Company, implementing enterprise security policies and NAT rules. Configured SD-WAN to aggregate and load-balance 9 ISP internet lines, optimizing bandwidth utilization and ensuring link redundancy.
+                    </p>
+                </div>
+
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-sky-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3">Givmod - Windows Server & Active Directory Infrastructure Deployment</h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        Built and configured a Windows Server environment from the ground up for Givmod Company, setting up Active Directory (Domain Controller), DNS, and DHCP, along with Group Policy Objects (GPO) and secure File Sharing permissions.
+                    </p>
+                </div>
+
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-indigo-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3">High Availability (HA) Firewall & Routing Setup (FortiGate 40F)</h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        Deployed dual FortiGate 40F appliances operating as edge routers and configured High Availability (HA) clustering to provide automatic failover and zero network downtime.
+                    </p>
+                </div>
+
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-indigo-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3">Ain Shams University Hospitals - Huawei Enterprise Switching Deployment (Core, Distribution & Edge)</h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        Configured and deployed a full Huawei switching infrastructure from scratch across Core, Distribution (S6730), and Edge (S5731) layers. Implemented VLAN segmentation, inter-VLAN routing, and Eth-Trunk (EtherChannel) link aggregation to ensure high-speed, redundant campus connectivity.
+                    </p>
+                </div>
+
+                <div class="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.34rem)] bg-[#0F172A] p-6 sm:p-8 rounded-2xl border border-slate-800 hover:border-indigo-500/30 transition-colors">
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-3">Ain Shams University Hopitals - Dell PowerEdge R550 Bare-Metal Server & ESXi Deployment</h3>
+                    <p class="text-sm sm:text-base text-slate-400 leading-relaxed">
+                        Provisioned a physical Dell PowerEdge R550 server from scratch, configuring out-of-band management via iDRAC and hardware RAID arrays. Installed and configured VMware ESXi hypervisor to establish a production-ready virtualization host.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-white">Contacts</h2>
+
+            <div class="grid grid-cols-1 sm:flex sm:flex-wrap justify-center gap-3 sm:gap-4 max-w-3xl mx-auto mt-8 sm:mt-10">
+                <a href="https://www.linkedin.com/in/ahmedmahfouz680/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-[#0F172A] border border-slate-800 hover:border-blue-500/50 hover:bg-slate-800/60 transition-all group">
+                    <i class="fa-brands fa-linkedin text-xl text-blue-400 group-hover:scale-110 transition-transform"></i>
+                    <span class="font-medium text-white text-sm whitespace-nowrap">LinkedIn</span>
+                </a>
+
+                <a href="https://github.com/ahmedmahfouz680" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-[#0F172A] border border-slate-800 hover:border-slate-500 hover:bg-slate-800/60 transition-all group">
+                    <i class="fa-brands fa-github text-xl text-slate-200 group-hover:scale-110 transition-transform"></i>
+                    <span class="font-medium text-white text-sm whitespace-nowrap">GitHub</span>
+                </a>
+
+                <a href="mailto:ahmedmahfouz680@gmail.com" class="flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-[#0F172A] border border-slate-800 hover:border-sky-500/50 hover:bg-slate-800/60 transition-all group">
+                    <i class="fa-solid fa-envelope text-xl text-sky-400 group-hover:scale-110 transition-transform"></i>
+                    <span class="font-medium text-white text-sm whitespace-nowrap">Gmail</span>
+                </a>
+
+                <a href="tel:+201108511453" class="flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-[#0F172A] border border-slate-800 hover:border-emerald-500/50 hover:bg-slate-800/60 transition-all group">
+                    <i class="fa-solid fa-phone text-xl text-emerald-400 group-hover:scale-110 transition-transform"></i>
+                    <span class="font-medium text-white text-sm whitespace-nowrap">+20 1108511453</span>
+                </a>
+
+                <a href="https://flowcv.com/resume/a9h7the097o3" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-[#0F172A] border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-800/60 transition-all group">
+                    <i class="fa-solid fa-file-pdf text-xl text-indigo-400 group-hover:scale-110 transition-transform"></i>
+                    <span class="font-medium text-white text-sm whitespace-nowrap">CV</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-6 border-t border-slate-800/80 bg-[#0B1120]">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-500">
+            © 2026 Ahmed Mahfouz. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        }
+    </script>
+</body>
+</html>
